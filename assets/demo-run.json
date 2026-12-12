@@ -1,0 +1,1003 @@
+{
+  "agent": "Runway Guard",
+  "mode": "demo",
+  "wallet": "demo-treasury (fixture, not a real wallet)",
+  "attribution": "Data by CoinGecko API",
+  "policy": {
+    "monthly_burn_usd": 25000.0,
+    "target_runway_months": 12.0,
+    "min_stable_pct": 40.0,
+    "max_single_pct": 35.0,
+    "max_impact_pct": 1.0,
+    "daily_volume_cap_pct": 10.0,
+    "swap_fee_pct": 0.25
+  },
+  "totals": {
+    "total_usd": 1377192,
+    "stable_usd": 108150,
+    "stable_pct": 7.8529,
+    "valued_count": 10,
+    "unvalued_count": 2,
+    "hhi": 0.1628
+  },
+  "runway_months_now": 4.3,
+  "positions": [
+    {
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "symbol": "JUP",
+      "name": "Jupiter",
+      "balance": 412000,
+      "price_usd": 0.812,
+      "value_usd": 334544,
+      "change_24h_pct": -6.2,
+      "pool_liquidity_usd": 6800000,
+      "volume_24h_usd": 1900000,
+      "gt_score": 88,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "top10_holder_pct": 31,
+      "pnl_usd": null,
+      "sources": [
+        "demo fixture (no API key set)"
+      ],
+      "is_stable": false,
+      "weight_pct": 24.29,
+      "risk_score": 3.3,
+      "days_to_exit": 9.7
+    },
+    {
+      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "symbol": "WIF",
+      "name": "dogwifhat",
+      "balance": 148000,
+      "price_usd": 1.94,
+      "value_usd": 287120,
+      "change_24h_pct": -11.4,
+      "pool_liquidity_usd": 3100000,
+      "volume_24h_usd": 980000,
+      "gt_score": 74,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "top10_holder_pct": 38,
+      "pnl_usd": null,
+      "sources": [
+        "demo fixture (no API key set)"
+      ],
+      "is_stable": false,
+      "weight_pct": 20.85,
+      "risk_score": 8.4,
+      "days_to_exit": 18.3
+    },
+    {
+      "mint": "So11111111111111111111111111111111111111112",
+      "symbol": "SOL",
+      "name": "Wrapped SOL",
+      "balance": 1240,
+      "price_usd": 212.4,
+      "value_usd": 263376,
+      "change_24h_pct": -3.8,
+      "pool_liquidity_usd": 92000000,
+      "volume_24h_usd": 41000000,
+      "gt_score": 99,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "top10_holder_pct": 9,
+      "pnl_usd": null,
+      "sources": [
+        "demo fixture (no API key set)"
+      ],
+      "is_stable": false,
+      "weight_pct": 19.12,
+      "risk_score": 0.2,
+      "days_to_exit": 0.6
+    },
+    {
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "symbol": "BONK",
+      "name": "Bonk",
+      "balance": 4900000000,
+      "price_usd": 3.12e-05,
+      "value_usd": 152880,
+      "change_24h_pct": -8.9,
+      "pool_liquidity_usd": 2400000,
+      "volume_24h_usd": 760000,
+      "gt_score": 71,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "top10_holder_pct": 42,
+      "pnl_usd": null,
+      "sources": [
+        "demo fixture (no API key set)"
+      ],
+      "is_stable": false,
+      "weight_pct": 11.1,
+      "risk_score": 8.0,
+      "days_to_exit": 12.6
+    },
+    {
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "name": "USD Coin",
+      "balance": 86400,
+      "price_usd": 1.0,
+      "value_usd": 86400,
+      "change_24h_pct": 0.0,
+      "pool_liquidity_usd": 48000000,
+      "volume_24h_usd": 9400000,
+      "gt_score": 99,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "top10_holder_pct": 18,
+      "pnl_usd": null,
+      "sources": [
+        "demo fixture (no API key set)"
+      ],
+      "is_stable": true,
+      "weight_pct": 6.27,
+      "risk_score": 0.0,
+      "days_to_exit": 0.4
+    },
+    {
+      "mint": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+      "symbol": "MEW",
+      "name": "cat in a dogs world",
+      "balance": 38000000,
+      "price_usd": 0.00184,
+      "value_usd": 69920,
+      "change_24h_pct": -4.1,
+      "pool_liquidity_usd": 96000,
+      "volume_24h_usd": 21000,
+      "gt_score": 44,
+      "mint_authority": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+      "freeze_authority": null,
+      "top10_holder_pct": 58,
+      "pnl_usd": null,
+      "sources": [
+        "demo fixture (no API key set)"
+      ],
+      "is_stable": false,
+      "weight_pct": 5.08,
+      "risk_score": 70.2,
+      "days_to_exit": 144.2
+    },
+    {
+      "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+      "symbol": "PNUT",
+      "name": "Peanut the Squirrel",
+      "balance": 210000,
+      "price_usd": 0.284,
+      "value_usd": 59640,
+      "change_24h_pct": -22.3,
+      "pool_liquidity_usd": 180000,
+      "volume_24h_usd": 64000,
+      "gt_score": 52,
+      "mint_authority": null,
+      "freeze_authority": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+      "top10_holder_pct": 55,
+      "pnl_usd": null,
+      "sources": [
+        "demo fixture (no API key set)"
+      ],
+      "is_stable": false,
+      "weight_pct": 4.33,
+      "risk_score": 63.8,
+      "days_to_exit": 65.6
+    },
+    {
+      "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "symbol": "POPCAT",
+      "name": "Popcat",
+      "balance": 96500,
+      "price_usd": 0.612,
+      "value_usd": 59058,
+      "change_24h_pct": -17.6,
+      "pool_liquidity_usd": 410000,
+      "volume_24h_usd": 118000,
+      "gt_score": 63,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "top10_holder_pct": 47,
+      "pnl_usd": null,
+      "sources": [
+        "demo fixture (no API key set)"
+      ],
+      "is_stable": false,
+      "weight_pct": 4.29,
+      "risk_score": 25.4,
+      "days_to_exit": 28.5
+    },
+    {
+      "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+      "symbol": "ORCA",
+      "name": "Orca",
+      "balance": 18400,
+      "price_usd": 2.31,
+      "value_usd": 42504,
+      "change_24h_pct": 1.8,
+      "pool_liquidity_usd": 1250000,
+      "volume_24h_usd": 210000,
+      "gt_score": 85,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "top10_holder_pct": 34,
+      "pnl_usd": null,
+      "sources": [
+        "demo fixture (no API key set)"
+      ],
+      "is_stable": false,
+      "weight_pct": 3.09,
+      "risk_score": 3.4,
+      "days_to_exit": 6.7
+    },
+    {
+      "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "symbol": "USDT",
+      "name": "Tether USD",
+      "balance": 21750,
+      "price_usd": 1.0,
+      "value_usd": 21750,
+      "change_24h_pct": 0.0,
+      "pool_liquidity_usd": 31000000,
+      "volume_24h_usd": 6100000,
+      "gt_score": 98,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "top10_holder_pct": 22,
+      "pnl_usd": null,
+      "sources": [
+        "demo fixture (no API key set)"
+      ],
+      "is_stable": true,
+      "weight_pct": 1.58,
+      "risk_score": 0.0,
+      "days_to_exit": 0.1
+    },
+    {
+      "mint": "LookAlike1111111111111111111111111111111111",
+      "symbol": "USDC",
+      "name": "USD Coin (unverified)",
+      "balance": 250000,
+      "price_usd": null,
+      "value_usd": null,
+      "change_24h_pct": null,
+      "pool_liquidity_usd": null,
+      "volume_24h_usd": null,
+      "gt_score": null,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "top10_holder_pct": null,
+      "pnl_usd": null,
+      "sources": [
+        "demo fixture (no API key set)"
+      ],
+      "is_stable": true,
+      "weight_pct": null,
+      "risk_score": 0.0,
+      "days_to_exit": null
+    },
+    {
+      "mint": "DeadTail11111111111111111111111111111111111",
+      "symbol": "TAIL",
+      "name": "Dead Tail Token",
+      "balance": 8400000,
+      "price_usd": null,
+      "value_usd": null,
+      "change_24h_pct": null,
+      "pool_liquidity_usd": null,
+      "volume_24h_usd": null,
+      "gt_score": 12,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "top10_holder_pct": 91,
+      "pnl_usd": null,
+      "sources": [
+        "demo fixture (no API key set)"
+      ],
+      "is_stable": false,
+      "weight_pct": null,
+      "risk_score": 44.5,
+      "days_to_exit": null
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "code": "RUNWAY",
+      "title": "Stable runway is 4.3 months, policy wants 12",
+      "detail": "$108,150 in stables against $25,000/month burn. Shortfall to target: $191,850.",
+      "symbol": "",
+      "evidence": [
+        "wallet balances (CoinGecko API)"
+      ]
+    },
+    {
+      "severity": "critical",
+      "code": "EXITABILITY",
+      "title": "MEW position is 73% of its pool liquidity",
+      "detail": "$69,920 held vs $96,000 pool reserve. At \u22641.0% impact per clip, a full exit takes about 144.2 clips/days. Spot value is not exit value.",
+      "symbol": "MEW",
+      "evidence": [
+        "demo fixture (no API key set)"
+      ]
+    },
+    {
+      "severity": "warn",
+      "code": "STABLE_SHARE",
+      "title": "Stables are 7.9% of treasury, policy floor is 40%",
+      "detail": "A drawdown in the volatile sleeve would force selling into thin pools.",
+      "symbol": "",
+      "evidence": [
+        "wallet balances (CoinGecko API)"
+      ]
+    },
+    {
+      "severity": "warn",
+      "code": "MINT_AUTHORITY",
+      "title": "MEW mint authority is still live",
+      "detail": "Authority 9xQeWvG8\u2026 can mint new supply and dilute this position.",
+      "symbol": "MEW",
+      "evidence": [
+        "demo fixture (no API key set)"
+      ]
+    },
+    {
+      "severity": "warn",
+      "code": "GT_SCORE",
+      "title": "MEW GT Score is 44/100",
+      "detail": "CoinGecko's trust score for this token is in the bottom half.",
+      "symbol": "MEW",
+      "evidence": [
+        "demo fixture (no API key set)"
+      ]
+    },
+    {
+      "severity": "warn",
+      "code": "HOLDER_CONCENTRATION",
+      "title": "Top 10 wallets hold 58% of MEW",
+      "detail": "A single holder exiting ahead of this treasury can erase the pool.",
+      "symbol": "MEW",
+      "evidence": [
+        "demo fixture (no API key set)"
+      ]
+    },
+    {
+      "severity": "warn",
+      "code": "FREEZE_AUTHORITY",
+      "title": "PNUT freeze authority is still live",
+      "detail": "Authority 7xKXtg2C\u2026 can freeze token accounts, including this wallet's.",
+      "symbol": "PNUT",
+      "evidence": [
+        "demo fixture (no API key set)"
+      ]
+    },
+    {
+      "severity": "warn",
+      "code": "EXITABILITY",
+      "title": "PNUT position is 33% of its pool liquidity",
+      "detail": "$59,640 held vs $180,000 pool reserve. At \u22641.0% impact per clip, a full exit takes about 65.6 clips/days. Spot value is not exit value.",
+      "symbol": "PNUT",
+      "evidence": [
+        "demo fixture (no API key set)"
+      ]
+    },
+    {
+      "severity": "warn",
+      "code": "HOLDER_CONCENTRATION",
+      "title": "Top 10 wallets hold 55% of PNUT",
+      "detail": "A single holder exiting ahead of this treasury can erase the pool.",
+      "symbol": "PNUT",
+      "evidence": [
+        "demo fixture (no API key set)"
+      ]
+    },
+    {
+      "severity": "info",
+      "code": "UNVALUED",
+      "title": "USDC could not be valued",
+      "detail": "2.5e+05 units with no reliable price \u2014 possible look-alike or dead token. Excluded from every total in this report.",
+      "symbol": "USDC",
+      "evidence": [
+        "demo fixture (no API key set)"
+      ]
+    },
+    {
+      "severity": "info",
+      "code": "UNVALUED",
+      "title": "TAIL could not be valued",
+      "detail": "8.4e+06 units with no reliable price \u2014 possible look-alike or dead token. Excluded from every total in this report.",
+      "symbol": "TAIL",
+      "evidence": [
+        "demo fixture (no API key set)"
+      ]
+    }
+  ],
+  "plan": {
+    "target_stable_usd": 550876.8,
+    "raise_needed_usd": 442726.8,
+    "gross_usd": 451581.48,
+    "est_proceeds_usd": 446013.12,
+    "days": 29,
+    "iterations": 1,
+    "feasible": true,
+    "notes": [
+      "Lane B (trapped tail): MEW, PNUT hold $129,560 spot value that cannot exit in \u2265$2,000 clips at \u22641.0% impact; scheduled separately below and excluded from the runway math.",
+      "57 clips over 29 day(s); each clip respects \u22641.0% estimated impact and \u226410% of 24h volume where data exists."
+    ],
+    "tail_exit": {
+      "positions": [
+        {
+          "symbol": "MEW",
+          "spot_usd": 69920,
+          "clip_usd": 484.85,
+          "days": 145,
+          "est_exit_proceeds_usd": 69048.55,
+          "haircut_pct": 1.2
+        },
+        {
+          "symbol": "PNUT",
+          "spot_usd": 59640,
+          "clip_usd": 909.09,
+          "days": 66,
+          "est_exit_proceeds_usd": 58898.15,
+          "haircut_pct": 1.2
+        }
+      ],
+      "spot_usd": 129560,
+      "est_exit_proceeds_usd": 127946.7
+    },
+    "tranches": [
+      {
+        "day": 1,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 1,
+        "symbol": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "gross_usd": 12121.21,
+        "est_proceeds_usd": 11970.0,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 30.3
+      },
+      {
+        "day": 1,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 2,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 2,
+        "symbol": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "gross_usd": 12121.21,
+        "est_proceeds_usd": 11970.0,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 30.3
+      },
+      {
+        "day": 2,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 3,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 3,
+        "symbol": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "gross_usd": 12121.21,
+        "est_proceeds_usd": 11970.0,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 30.3
+      },
+      {
+        "day": 3,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 4,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 4,
+        "symbol": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "gross_usd": 12121.21,
+        "est_proceeds_usd": 11970.0,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 30.3
+      },
+      {
+        "day": 4,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 5,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 5,
+        "symbol": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "gross_usd": 12121.21,
+        "est_proceeds_usd": 11970.0,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 30.3
+      },
+      {
+        "day": 5,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 6,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 6,
+        "symbol": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "gross_usd": 12121.21,
+        "est_proceeds_usd": 11970.0,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 30.3
+      },
+      {
+        "day": 6,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 7,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 7,
+        "symbol": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "gross_usd": 12121.21,
+        "est_proceeds_usd": 11970.0,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 30.3
+      },
+      {
+        "day": 7,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 8,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 8,
+        "symbol": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "gross_usd": 12121.21,
+        "est_proceeds_usd": 11970.0,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 30.3
+      },
+      {
+        "day": 8,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 9,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 9,
+        "symbol": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "gross_usd": 8433.64,
+        "est_proceeds_usd": 8353.84,
+        "est_impact_pct": 0.698,
+        "est_fee_usd": 21.08
+      },
+      {
+        "day": 9,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 10,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 10,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 11,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 11,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 12,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 12,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 13,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 13,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 14,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 14,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 15,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 15,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 16,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 16,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 17,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 17,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 18,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 15656.57,
+        "est_proceeds_usd": 15461.25,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 39.14
+      },
+      {
+        "day": 18,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 19,
+        "symbol": "WIF",
+        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "gross_usd": 5301.82,
+        "est_proceeds_usd": 5270.54,
+        "est_impact_pct": 0.341,
+        "est_fee_usd": 13.25
+      },
+      {
+        "day": 19,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 20,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 21,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 22,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 23,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 24,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 25,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 26,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 27,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 28,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 2070.71,
+        "est_proceeds_usd": 2044.87,
+        "est_impact_pct": 1.0,
+        "est_fee_usd": 5.18
+      },
+      {
+        "day": 29,
+        "symbol": "POPCAT",
+        "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+        "gross_usd": 1078.2,
+        "est_proceeds_usd": 1069.88,
+        "est_impact_pct": 0.523,
+        "est_fee_usd": 2.7
+      }
+    ]
+  },
+  "post_plan": {
+    "stable_usd": 554163.12,
+    "total_usd": 1371623.8,
+    "stable_pct": 40.4,
+    "runway_months": 22.2,
+    "largest_volatile": {
+      "symbol": "JUP",
+      "pct": 24.4
+    },
+    "execution_cost_usd": 5568.36
+  },
+  "onchain_verification": {
+    "rpc_url": "https://solana-rpc.publicnode.com",
+    "checked": false,
+    "reason": "demo fixture mode; RPC cross-check runs in live mode"
+  },
+  "decision_log": [
+    {
+      "t": 1797045459.112,
+      "phase": "observe",
+      "detail": "demo fixture: 12 holdings"
+    },
+    {
+      "t": 1797045459.112,
+      "phase": "diagnose",
+      "detail": "total $1,377,192, stables 7.9%, runway 4.3 months"
+    },
+    {
+      "t": 1797045459.113,
+      "phase": "plan",
+      "detail": "raise $442,727 via 57 clips over 29 day(s), 1 simulation iteration(s)"
+    },
+    {
+      "t": 1797045459.113,
+      "phase": "simulate",
+      "detail": "post-plan stables 40.4%, runway 22.2 months, execution cost $5,568"
+    }
+  ],
+  "disclaimer": "Paper plan only. No transactions are signed or sent. Impact figures are constant-product estimates, not quotes. Scores and decisions are Runway Guard's own, not CoinGecko fields."
+}

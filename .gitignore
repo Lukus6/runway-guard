@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+assets/_frames/
+
+SUBMIT.md
